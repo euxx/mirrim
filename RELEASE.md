@@ -107,7 +107,7 @@ Check that only the installed copy runs and the camera stays idle on launch. Ope
 
 ## Prepare the Homebrew cask locally
 
-Maintain `Casks/mirrim.rb` in the separate [euxx/homebrew-casks](https://github.com/euxx/homebrew-casks) repository. The cask installs `Mirrim.app` from the same DMG as the manual download. It preserves macOS download quarantine. Gatekeeper may block the first launch of the unnotarized app.
+Maintain `Casks/mirrim.rb` in the separate [euxx/homebrew-casks](https://github.com/euxx/homebrew-casks) repository. The cask installs `Mirrim.app` from the same DMG as the manual download. Gatekeeper may block the first launch after a manual download.
 
 After packaging, run these checks from the Mirrim project root with both repositories in the same parent directory.
 
