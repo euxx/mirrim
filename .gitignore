@@ -1,0 +1,11 @@
+# SwiftPM and local build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.dmg
+*.log
+
+# Xcode and macOS user files
+xcuserdata/
+*.xcuserstate
+.DS_Store
