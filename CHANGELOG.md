@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.0 - 2026-12-30
+
 ### Added
 
 - Open a floating camera preview from the menu bar on macOS 13 or later.
